@@ -1,0 +1,7 @@
+1) Instale o Node.js no computador
+
+2) Abra o Prompt de Comando (CMD) nessa pasta (apagando o link acima do endereço desta pasta e digitando "cmd") 
+
+3) digite: node instalador.js
+
+4) Aperte Enter e o metrônomo será instalado nessa pasta atual
